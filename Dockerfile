@@ -19,7 +19,7 @@ FROM node:24.22.3-alpine3.24@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9
 # Pick up Alpine security fixes newer than the base image. The standalone
 # server needs only node, so npm/corepack (and their bundled tar, sigstore,
 # ...) are removed from the runtime image.
-RUN echo 'Alpine packages of 2026-12-02' && apk upgrade --no-cache \
+RUN echo 'Alpine packages of 2026-12-11' && apk upgrade --no-cache \
     && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
        /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
 WORKDIR /app
