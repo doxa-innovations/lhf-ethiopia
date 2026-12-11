@@ -17,7 +17,7 @@
     "seed": "tsx scripts/seed-cms.ts"
   },
   "dependencies": {
-    "@doxa-innovations/watch": "^0.1.0",
+    "@doxa-innovations/watch": "https://github.com/doxa-innovations/doxa-watch-node/releases/download/v0.1.1/doxa-innovations-watch-0.1.1.tgz",
     "@gsap/react": "^2.1.2",
     "@radix-ui/react-accordion": "^1.2.13",
     "@radix-ui/react-dialog": "^1.1.16",
